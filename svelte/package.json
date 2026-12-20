@@ -13,13 +13,13 @@
   ],
   "homepage": "https://hackbox.ca/docs/javascript-sdk/frameworks",
   "bugs": {
-    "url": "https://github.com/devanhurst/hackbox/issues"
+    "url": "https://github.com/devanhurst/hackbox-js/issues"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/devanhurst/hackbox.git",
-    "directory": "sdk/svelte"
+    "url": "git+https://github.com/devanhurst/hackbox-js.git",
+    "directory": "svelte"
   },
   "files": [
     "dist",

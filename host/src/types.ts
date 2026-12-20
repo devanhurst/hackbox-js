@@ -1,6 +1,6 @@
-// Wire-level shapes. These mirror the relay's `MemberState`
-// (relay/src/roomState.ts) and the documented public protocol — keep them in
-// step with that file and with docs/content/1.basics/2.concepts.md.
+// Wire-level shapes. These mirror the relay's `MemberState` and the documented
+// public protocol (https://hackbox.ca/docs/basics/concepts) — keep them in step
+// with it.
 
 /** A CSS-in-JS style object: any standard CSS property, camelCased. */
 export type Style = Record<

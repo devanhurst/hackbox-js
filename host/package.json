@@ -11,13 +11,13 @@
   ],
   "homepage": "https://hackbox.ca/docs/javascript-sdk/getting-started",
   "bugs": {
-    "url": "https://github.com/devanhurst/hackbox/issues"
+    "url": "https://github.com/devanhurst/hackbox-js/issues"
   },
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/devanhurst/hackbox.git",
-    "directory": "sdk/host"
+    "url": "git+https://github.com/devanhurst/hackbox-js.git",
+    "directory": "host"
   },
   "files": [
     "dist",

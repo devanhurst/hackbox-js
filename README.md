@@ -10,15 +10,17 @@ User documentation: [hackbox.ca/docs/javascript-sdk](https://hackbox.ca/docs/jav
 | [`@hackbox/vue`](./vue) | Vue composables. |
 | [`@hackbox/svelte`](./svelte) | Svelte stores. |
 
-The docs playground (`docs/components/DeviceConnection.vue`) is built on
-`@hackbox/host` and `@hackbox/vue`, and the docs build compiles them first.
+Licensed under the [MIT License](./LICENSE). Building a host for another
+engine? The Unity SDK is [hackbox-unity](https://github.com/devanhurst/hackbox-unity).
 
 ## Developing
 
 ```bash
-npm -w @hackbox/host test         # or -w @hackbox/react, @hackbox/vue, @hackbox/svelte
-npm -w @hackbox/host run type-check
-npm run sdk:build                  # build all four, core first
+npm ci
+npm test                          # all four; or npm -w @hackbox/host test
+npm run type-check
+npm run build                     # build all four, core first
+npm run fmt                       # oxfmt (fmt:check runs in CI)
 ```
 
 The adapters type-check and test against the core's source, so they don't
@@ -47,7 +49,7 @@ a staged release instead, `npm stage reject <stage-id>` each package; its
 version number stays used.
 
 **Versions.** By default each release is the next patch after the newest
-version released or staged so far (`scripts/sdk-release-version.mjs` reads
+version released or staged so far (`scripts/release-version.mjs` reads
 npm and the `sdk-v*` tags, since a staged version isn't visible on npm yet).
 The version in the repo's `package.json` files is a floor, not the current
 release: CI stamps the new version onto the packages and doesn't commit it
@@ -56,7 +58,7 @@ back, so check npm or the `sdk-v*` tags for what's out.
 For anything other than a patch, set the version in your PR:
 
 ```bash
-npm run sdk:version -- 0.2.0
+npm run version:set -- 0.2.0
 ```
 
 That sets every package's version, points the adapters at the matching
@@ -75,7 +77,7 @@ be staged twice.
 **Auth.** The workflow uses npm
 [trusted publishing](https://docs.npmjs.com/trusted-publishers) (GitHub's OIDC
 identity), set up on npmjs.com for each package: repository
-`devanhurst/hackbox`, workflow `release-sdk.yml`. Its **Allowed actions**
+`devanhurst/hackbox-js`, workflow `release-sdk.yml`. Its **Allowed actions**
 should stay at staging only, with "Allow npm publish" unticked. No npm token
 is needed, and none should be created. A new package added to the SDK would
 need its first version published by hand (`npm publish -w <name>

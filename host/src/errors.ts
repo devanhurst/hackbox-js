@@ -23,8 +23,8 @@ export class HackboxError extends Error {
   }
 }
 
-// The relay's terminal `error` messages (relay/src/main.ts, documented in
-// docs/content/3.advanced/4.errors-and-lifecycle.md). Matched by prefix so a
+// The relay's terminal `error` messages (documented in
+// https://hackbox.ca/docs/advanced/errors-and-lifecycle). Matched by prefix so a
 // reworded tail doesn't break the mapping.
 const RELAY_MESSAGES: [prefix: string, code: HackboxErrorCode][] = [
   ["This room does not exist", "room-not-found"],

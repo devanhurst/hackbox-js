@@ -1,7 +1,7 @@
 import { errorFromRelay, type HackboxError } from "./errors.js";
 import type { ConnectionStatus, WebSocketConstructor, WebSocketLike } from "./types.js";
 
-// The relay's transport rules (docs/content/3.advanced/4.errors-and-lifecycle.md):
+// The relay's transport rules (https://hackbox.ca/docs/advanced/errors-and-lifecycle):
 // - every frame is a JSON `{ type, payload }` envelope;
 // - send a bare `ping` every ~25s, the relay answers `pong` at the edge;
 // - a close code >= 4000 is terminal (preceded by an `error` frame): never reconnect;

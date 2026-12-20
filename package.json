@@ -1,0 +1,31 @@
+{
+  "name": "hackbox-js",
+  "private": true,
+  "description": "The Hackbox JavaScript SDK: @hackbox/host and its React, Vue and Svelte adapters.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devanhurst/hackbox-js.git"
+  },
+  "workspaces": [
+    "host",
+    "react",
+    "vue",
+    "svelte"
+  ],
+  "scripts": {
+    "build": "npm -w @hackbox/host run build && npm -w @hackbox/react -w @hackbox/vue -w @hackbox/svelte run build",
+    "type-check": "npm -ws run type-check",
+    "test": "npm -ws test",
+    "version:set": "node scripts/set-version.mjs",
+    "lint": "oxlint --type-aware",
+    "lint:fix": "oxlint --fix",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.55.0",
+    "oxlint": "^1.70.0",
+    "oxlint-tsgolint": "^0.23.0"
+  }
+}

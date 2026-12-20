@@ -1,7 +1,7 @@
 import type { Component, Style } from "./types.js";
 
 // Typed builders for the player components documented in
-// docs/content/2.components/. Each returns a plain `{ type, props }` object, so
+// https://hackbox.ca/docs/components/overview. Each returns a plain `{ type, props }` object, so
 // the output is ordinary JSON: safe to put in framework state, log, or send.
 
 export interface TextProps {
