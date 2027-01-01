@@ -40,7 +40,10 @@ export interface TextInputProps {
   step?: number;
   /** Clear after each submit so the player can send several values. */
   persistent?: boolean;
+  /** Styles the input box. The submit button takes only its `fontFamily`. */
   style?: Style;
+  /** The full-width button below the input. Default label `"Submit"`. */
+  submit?: { label?: string; style?: Style };
 }
 
 export interface LayoutStyle extends Style {
@@ -71,7 +74,10 @@ export interface RangeProps {
   min?: number;
   max?: number;
   step?: number;
+  /** Styles the input box. The submit button takes only its `fontFamily`. */
   style?: Style;
+  /** The full-width button below the input. Default label `"Submit"`. */
+  submit?: { label?: string; style?: Style };
 }
 
 export const Text = (props: TextProps): Component<TextProps> => ({ type: "Text", props });
